@@ -1,0 +1,32 @@
+export const coffeeMenu = [
+  { id: 1, name: 'Traditional Jebena Coffee', price: 45, desc: 'Authentic Ethiopian coffee ceremony experience', category: 'traditional' },
+  { id: 2, name: 'Spiced Buna', price: 50, desc: 'Coffee with cardamom and cinnamon', category: 'traditional' },
+  { id: 3, name: 'Honey Coffee', price: 55, desc: 'Sweet coffee with Ethiopian honey', category: 'traditional' },
+  { id: 4, name: 'Butter Coffee', price: 60, desc: 'Rich coffee with traditional spiced butter', category: 'traditional' },
+  { id: 5, name: 'Espresso', price: 35, desc: 'Strong Ethiopian single origin', category: 'modern' },
+  { id: 6, name: 'Cappuccino', price: 50, desc: 'Creamy foam with Ethiopian beans', category: 'modern' },
+  { id: 7, name: 'Latte', price: 55, desc: 'Smooth milk coffee blend', category: 'modern' },
+  { id: 8, name: 'Macchiato', price: 40, desc: 'Espresso with milk foam', category: 'modern' },
+  { id: 9, name: 'Americano', price: 38, desc: 'Diluted espresso, smooth taste', category: 'modern' },
+  { id: 10, name: 'Cold Brew', price: 60, desc: '24-hour steeped Ethiopian coffee', category: 'cold' },
+  { id: 11, name: 'Iced Coffee', price: 50, desc: 'Chilled traditional brew', category: 'cold' },
+  { id: 12, name: 'Coffee Smoothie', price: 70, desc: 'Blended coffee with banana', category: 'cold' },
+  { id: 13, name: 'Ginger Tea', price: 30, desc: 'Fresh ginger infusion', category: 'tea' },
+  { id: 14, name: 'Spiced Chai', price: 35, desc: 'Ethiopian spice blend tea', category: 'tea' },
+  { id: 15, name: 'Mint Tea', price: 28, desc: 'Fresh mint leaves infusion', category: 'tea' },
+];
+
+export const reviews = [
+  { id: 1, name: 'Abebe Tadesse', rating: 5, text: 'Amazing cultural performance! The dancers brought authentic Ethiopian heritage to our wedding.', service: 'Cultural Troupe' },
+  { id: 2, name: 'Sara Mengistu', rating: 5, text: 'The coffee ceremony was the highlight of our corporate event. Truly memorable!', service: 'Coffee Catering' },
+  { id: 3, name: 'Daniel Bekele', rating: 5, text: 'Professional ushers who represented our brand perfectly. Highly recommend!', service: 'Protocol Services' },
+  { id: 4, name: 'Helen Girma', rating: 4, text: 'Beautiful traditional dances. Our guests were mesmerized by the performance.', service: 'Cultural Troupe' },
+  { id: 5, name: 'Yonas Hailu', rating: 5, text: 'The best coffee ceremony service in the city. Authentic and professional.', service: 'Coffee Catering' },
+  { id: 6, name: 'Marta Tesfaye', rating: 5, text: 'Our event was flawless thanks to IZOGEYE protocol team.', service: 'Protocol Services' },
+  { id: 7, name: 'Kebede Alemu', rating: 5, text: 'Incredible energy and authentic costumes. Made our festival unforgettable!', service: 'Cultural Troupe' },
+  { id: 8, name: 'Tigist Worku', rating: 5, text: 'The aroma of freshly roasted coffee filled our venue. Guests loved it!', service: 'Coffee Catering' },
+  { id: 9, name: 'Solomon Desta', rating: 4, text: 'Very organized and professional team. Will definitely book again.', service: 'Protocol Services' },
+  { id: 10, name: 'Rahel Gebre', rating: 5, text: 'From start to finish, IZOGEYE exceeded our expectations. True professionals!', service: 'Cultural Troupe' },
+  { id: 11, name: 'Dawit Mekonnen', rating: 5, text: 'The traditional coffee ceremony added such cultural richness to our wedding.', service: 'Coffee Catering' },
+  { id: 12, name: 'Bethlehem Assefa', rating: 5, text: 'Elegant ushers who made every guest feel welcome and valued.', service: 'Protocol Services' },
+];
